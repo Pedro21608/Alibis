@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2300" viewBox="0 0 1600 2300" role="img" aria-labelledby="title description">
+  <title id="title">Dicionário de dados do front-end Alibis</title>
+  <desc id="description">Estados e dados da interface de autenticação, perfil, rastreamento, preferências, acessibilidade e downloads.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071427"/><stop offset="1" stop-color="#0F2644"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#347DE0"/><stop offset="1" stop-color="#4F86FF"/></linearGradient>
+    <style>
+      text{font-family:Segoe UI,Arial,sans-serif;fill:#F6FBFF}.eyebrow{font-size:20px;font-weight:700;letter-spacing:3px;fill:#A1C7FF}.title{font-size:58px;font-weight:750}.subtitle{font-size:23px;fill:#CAE0FF}.panel{fill:#0B1E37;stroke:#31577F;stroke-width:2}.section{font-size:27px;font-weight:700}.small{font-size:18px;fill:#CAE0FF}.colhead{font-size:17px;font-weight:700;fill:#EAF4FF}.field{font-family:Consolas,monospace;font-size:18px;font-weight:700;fill:#A1C7FF}.type{font-size:17px;fill:#D8E9FC}.desc{font-size:16px;fill:#EAF4FF}.muted{font-size:17px;fill:#AFC7E8}.line{stroke:#31577F;stroke-width:1.4}.pill{fill:#16375C;stroke:#6EAFFF;stroke-width:1.5}.pilltext{font-size:16px;font-weight:700;fill:#C8E1FF;text-anchor:middle}
+    </style>
+  </defs>
+  <rect width="1600" height="2300" fill="url(#background)"/>
+  <rect x="80" y="58" width="62" height="8" rx="4" fill="#4F86FF"/>
+  <text x="80" y="112" class="eyebrow">ALIBIS  /  MODELO DE DADOS</text>
+  <text x="80" y="184" class="title">Dicionário de dados</text>
+  <text x="80" y="226" class="subtitle">Front-end · estados React, formulários, painel e preferências locais</text>
+
+  <rect x="70" y="260" width="1460" height="410" rx="20" class="panel"/>
+  <rect x="70" y="260" width="1460" height="62" rx="20" fill="url(#blue)"/><path d="M70 302v20h1460v-20" fill="url(#blue)"/>
+  <text x="105" y="302" class="section">01  Autenticação e sessão</text>
+  <rect x="95" y="342" width="1410" height="42" rx="8" fill="#17365B"/>
+  <text x="120" y="370" class="colhead">CAMPO</text><text x="480" y="370" class="colhead">TIPO</text><text x="700" y="370" class="colhead">USO / PERSISTÊNCIA</text>
+  <path d="M450 342v302M670 342v302" class="line"/><path d="M95 436h1410M95 488h1410M95 540h1410M95 592h1410" class="line"/>
+  <text x="120" y="418" class="field">authEmail</text><text x="480" y="418" class="type">string</text><text x="700" y="418" class="desc">Email de login, cadastro ou recuperação; estado temporário.</text>
+  <text x="120" y="470" class="field">authPassword / confirmPassword</text><text x="480" y="470" class="type">string</text><text x="700" y="470" class="desc">Entrada e confirmação no cadastro; não são salvas pelo front-end.</text>
+  <text x="120" y="522" class="field">authMode</text><text x="480" y="522" class="type">enum</text><text x="700" y="522" class="desc">login, signup ou reset; escolhe o formulário exibido.</text>
+  <text x="120" y="574" class="field">currentUser</text><text x="480" y="574" class="type">Firebase User / null</text><text x="700" y="574" class="desc">Sessão observada no Firebase Auth; email/senha ou Google.</text>
+  <text x="120" y="626" class="field">authError / authLoading</text><text x="480" y="626" class="type">string / boolean</text><text x="700" y="626" class="desc">Feedback e carregamento das ações; estado temporário.</text>
+
+  <rect x="70" y="700" width="1460" height="570" rx="20" class="panel"/>
+  <rect x="70" y="700" width="1460" height="62" rx="20" fill="url(#blue)"/><path d="M70 742v20h1460v-20" fill="url(#blue)"/>
+  <text x="105" y="742" class="section">02  Perfil e manutenção</text>
+  <rect x="95" y="782" width="1410" height="42" rx="8" fill="#17365B"/>
+  <text x="120" y="810" class="colhead">CAMPO</text><text x="480" y="810" class="colhead">TIPO</text><text x="700" y="810" class="colhead">USO / PERSISTÊNCIA</text>
+  <path d="M450 782v455M670 782v455" class="line"/>
+  <path d="M95 873h1410M95 922h1410M95 971h1410M95 1020h1410M95 1069h1410M95 1118h1410M95 1167h1410" class="line"/>
+  <text x="120" y="856" class="field">profileName / profilePhotoUrl</text><text x="480" y="856" class="type">string</text><text x="700" y="856" class="desc">Nome da sessão; foto Google somente leitura.</text>
+  <text x="120" y="905" class="field">newEmail / newDisplayName</text><text x="480" y="905" class="type">string</text><text x="700" y="905" class="desc">Valores editáveis mantidos até confirmar o salvamento.</text>
+  <text x="120" y="954" class="field">newPassword / confirmação</text><text x="480" y="954" class="type">string</text><text x="700" y="954" class="desc">Nova senha precisa de 8+ caracteres, número e símbolo.</text>
+  <text x="120" y="1003" class="field">currentPassword</text><text x="480" y="1003" class="type">string</text><text x="700" y="1003" class="desc">Reautentica conta email/senha; Google usa pop-up.</text>
+  <text x="120" y="1052" class="field">confirmChanges</text><text x="480" y="1052" class="type">boolean</text><text x="700" y="1052" class="desc">Checkbox obrigatório antes de salvar alterações.</text>
+  <text x="120" y="1101" class="field">showMaintenance</text><text x="480" y="1101" class="type">boolean</text><text x="700" y="1101" class="desc">Controla a abertura/recolhimento da manutenção.</text>
+  <text x="120" y="1150" class="field">deleteConfirmation</text><text x="480" y="1150" class="type">string</text><text x="700" y="1150" class="desc">Exclusão só prossegue quando o texto é EXCLUIR.</text>
+  <text x="120" y="1199" class="field">accountError / accountLoading</text><text x="480" y="1199" class="type">string / boolean</text><text x="700" y="1199" class="desc">Feedback e estado das operações de manutenção.</text>
+  <rect x="95" y="1215" width="1410" height="38" rx="8" fill="#102D4E"/><text x="120" y="1241" class="muted">Senhas e campos editáveis permanecem temporários no navegador; a persistência é feita pelo Firebase.</text>
+
+  <rect x="70" y="1300" width="710" height="420" rx="20" class="panel"/>
+  <rect x="70" y="1300" width="710" height="62" rx="20" fill="url(#blue)"/><path d="M70 1342v20h710v-20" fill="url(#blue)"/>
+  <text x="105" y="1342" class="section">03  Rastreamento</text>
+  <text x="105" y="1400" class="field">user</text><text x="270" y="1400" class="type">Firebase User / null</text>
+  <path d="M95 1420h660M95 1470h660M95 1520h660M95 1570h660M95 1620h660" class="line"/>
+  <text x="105" y="1453" class="field">location.latitude / longitude</text><text x="105" y="1503" class="field">location.timestamp</text><text x="105" y="1553" class="field">loading / error</text><text x="105" y="1603" class="field">debugInfo</text><text x="105" y="1653" class="small">Dados vêm de snapshots Firestore; o site não grava GPS.</text>
+
+  <rect x="810" y="1300" width="720" height="420" rx="20" class="panel"/>
+  <rect x="810" y="1300" width="720" height="62" rx="20" fill="url(#blue)"/><path d="M810 1342v20h720v-20" fill="url(#blue)"/>
+  <text x="845" y="1342" class="section">04  Preferências e acessibilidade</text>
+  <text x="845" y="1400" class="field">theme</text><text x="1050" y="1400" class="desc">light/dark · localStorage: theme</text>
+  <path d="M835 1420h670M835 1470h670M835 1520h670M835 1570h670M835 1620h670" class="line"/>
+  <text x="845" y="1453" class="field">easyMode</text><text x="1050" y="1453" class="desc">boolean · localStorage: easyMode</text>
+  <text x="845" y="1503" class="field">speechSupported / isReading</text><text x="845" y="1553" class="field">speechProgress / speechTime</text><text x="845" y="1603" class="field">feedbackVisible / feedbackType</text><text x="845" y="1653" class="small">Estados de interface; não são dados de perfil.</text>
+
+  <rect x="70" y="1750" width="1460" height="390" rx="20" class="panel"/>
+  <rect x="70" y="1750" width="1460" height="62" rx="20" fill="url(#blue)"/><path d="M70 1792v20h1460v-20" fill="url(#blue)"/>
+  <text x="105" y="1792" class="section">05  Configurações e valores derivados</text>
+  <rect x="95" y="1830" width="1410" height="42" rx="8" fill="#17365B"/>
+  <text x="120" y="1858" class="colhead">CAMPO</text><text x="480" y="1858" class="colhead">TIPO</text><text x="700" y="1858" class="colhead">USO</text>
+  <path d="M450 1830v227M670 1830v227" class="line"/><path d="M95 1920h1410M95 1968h1410M95 2016h1410" class="line"/>
+  <text x="120" y="1903" class="field">apkDownloadUrl</text><text x="480" y="1903" class="type">URL</text><text x="700" y="1903" class="desc">GitHub Release v1.0.1; configurável por VITE_APK_URL.</text>
+  <text x="120" y="1951" class="field">emailDomains</text><text x="480" y="1951" class="type">array string</text><text x="700" y="1951" class="desc">Sugestões de preenchimento; não restringem cadastro.</text>
+  <text x="120" y="1999" class="field">passwordStrength</text><text x="480" y="1999" class="type">Fraca/Média/Forte</text><text x="700" y="1999" class="desc">Calculada localmente por tamanho, número e símbolo.</text>
+  <text x="120" y="2047" class="field">Online</text><text x="480" y="2047" class="type">texto fixo</text><text x="700" y="2047" class="desc">Rótulo visual atual; não é estado de conexão verificado.</text>
+
+  <rect x="70" y="2160" width="1460" height="85" rx="18" fill="#102D4E" stroke="#4F86FF" stroke-width="2"/>
+  <text x="105" y="2213" class="small">Estados React são temporários, exceto theme e easyMode em localStorage e sessão do Firebase Auth.</text>
+  <text x="80" y="2280" class="muted">ALIBIS  ·  Dicionário atualizado conforme a implementação web atual</text>
+</svg>

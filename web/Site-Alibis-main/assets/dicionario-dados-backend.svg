@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1740" viewBox="0 0 1600 1740" role="img" aria-labelledby="title description">
+  <title id="title">Dicionário de dados do back-end Alibis</title>
+  <desc id="description">Campos do Firebase Authentication, perfil no Firestore e dados de localização do dispositivo.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071427"/><stop offset="1" stop-color="#0F2644"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#347DE0"/><stop offset="1" stop-color="#4F86FF"/></linearGradient>
+    <style>
+      text{font-family:Segoe UI,Arial,sans-serif;fill:#F6FBFF}.eyebrow{font-size:20px;font-weight:700;letter-spacing:3px;fill:#A1C7FF}.title{font-size:58px;font-weight:750}.subtitle{font-size:23px;fill:#CAE0FF}.panel{fill:#0B1E37;stroke:#31577F;stroke-width:2}.section{font-size:27px;font-weight:700}.small{font-size:18px;fill:#CAE0FF}.colhead{font-size:17px;font-weight:700;fill:#EAF4FF}.field{font-family:Consolas,monospace;font-size:19px;font-weight:700;fill:#A1C7FF}.type{font-size:18px;fill:#D8E9FC}.desc{font-size:17px;fill:#EAF4FF}.muted{font-size:17px;fill:#AFC7E8}.note{font-size:18px;fill:#EAF4FF}.line{stroke:#31577F;stroke-width:1.5}.pill{fill:#16375C;stroke:#6EAFFF;stroke-width:1.5}.pilltext{font-size:16px;font-weight:700;fill:#C8E1FF;text-anchor:middle}
+    </style>
+  </defs>
+  <rect width="1600" height="1740" fill="url(#background)"/>
+  <rect x="80" y="58" width="62" height="8" rx="4" fill="#4F86FF"/>
+  <text x="80" y="112" class="eyebrow">ALIBIS  /  MODELO DE DADOS</text>
+  <text x="80" y="184" class="title">Dicionário de dados</text>
+  <text x="80" y="226" class="subtitle">Back-end · Firebase Authentication, Cloud Firestore e localização</text>
+
+  <rect x="70" y="260" width="1460" height="400" rx="20" class="panel"/>
+  <rect x="70" y="260" width="1460" height="65" rx="20" fill="url(#blue)"/>
+  <path d="M70 305v20h1460v-20" fill="url(#blue)"/>
+  <text x="105" y="303" class="section">01  Firebase Authentication</text>
+  <rect x="95" y="345" width="1410" height="46" rx="9" fill="#17365B"/>
+  <text x="120" y="375" class="colhead">CAMPO</text><text x="420" y="375" class="colhead">TIPO</text><text x="700" y="375" class="colhead">OBRIGATÓRIO</text><text x="900" y="375" class="colhead">DESCRIÇÃO</text>
+  <path d="M390 345v295M670 345v295M860 345v295" class="line"/>
+  <path d="M95 441h1410M95 491h1410M95 541h1410M95 591h1410" class="line"/>
+  <text x="120" y="424" class="field">uid</text><text x="420" y="424" class="type">string</text><text x="700" y="424" class="type">Sim</text><text x="900" y="424" class="desc">ID único da conta; também identifica users/{uid}.</text>
+  <text x="120" y="474" class="field">email</text><text x="420" y="474" class="type">string / null</text><text x="700" y="474" class="type">Conforme provedor</text><text x="900" y="474" class="desc">Email associado ao login.</text>
+  <text x="120" y="524" class="field">displayName</text><text x="420" y="524" class="type">string / null</text><text x="700" y="524" class="type">Não</text><text x="900" y="524" class="desc">Nome de exibição do usuário.</text>
+  <text x="120" y="574" class="field">photoURL</text><text x="420" y="574" class="type">string / null</text><text x="700" y="574" class="type">Não</text><text x="900" y="574" class="desc">Foto do provedor, exibida sem edição pelo site.</text>
+  <text x="120" y="624" class="field">providerData</text><text x="420" y="624" class="type">array</text><text x="700" y="624" class="type">Sim</text><text x="900" y="624" class="desc">Provedores vinculados: password ou google.com.</text>
+
+  <rect x="70" y="690" width="1460" height="440" rx="20" class="panel"/>
+  <rect x="70" y="690" width="1460" height="65" rx="20" fill="url(#blue)"/>
+  <path d="M70 735v20h1460v-20" fill="url(#blue)"/>
+  <text x="105" y="733" class="section">02  Cloud Firestore · coleção users</text>
+  <text x="105" y="787" class="small">Documento: users/{uid}  ·  uid é o ID do documento, não um campo duplicado.</text>
+  <rect x="95" y="810" width="1410" height="44" rx="9" fill="#17365B"/>
+  <text x="120" y="839" class="colhead">CAMPO</text><text x="420" y="839" class="colhead">TIPO</text><text x="700" y="839" class="colhead">OBRIGATÓRIO</text><text x="900" y="839" class="colhead">DESCRIÇÃO</text>
+  <path d="M390 810v292M670 810v292M860 810v292" class="line"/>
+  <path d="M95 904h1410M95 954h1410M95 1004h1410M95 1054h1410" class="line"/>
+  <text x="120" y="887" class="field">email</text><text x="420" y="887" class="type">string</text><text x="700" y="887" class="type">Sim</text><text x="900" y="887" class="desc">Email atual da conta; sincronizado pelo site.</text>
+  <text x="120" y="937" class="field">displayName</text><text x="420" y="937" class="type">string</text><text x="700" y="937" class="type">Não</text><text x="900" y="937" class="desc">Nome sincronizado do Firebase Auth.</text>
+  <text x="120" y="987" class="field">createdAt</text><text x="420" y="987" class="type">Timestamp</text><text x="700" y="987" class="type">Na criação</text><text x="900" y="987" class="desc">Data criada pelo servidor com serverTimestamp().</text>
+  <text x="120" y="1037" class="field">role</text><text x="420" y="1037" class="type">string</text><text x="700" y="1037" class="type">Na criação</text><text x="900" y="1037" class="desc">Papel inicial: monitoring.</text>
+  <text x="120" y="1087" class="field">photoURL</text><text x="420" y="1087" class="type">string</text><text x="700" y="1087" class="type">Não / legado</text><text x="900" y="1087" class="desc">O site atual não grava este campo.</text>
+
+  <rect x="70" y="1160" width="1460" height="375" rx="20" class="panel"/>
+  <rect x="70" y="1160" width="1460" height="65" rx="20" fill="url(#blue)"/>
+  <path d="M70 1205v20h1460v-20" fill="url(#blue)"/>
+  <text x="105" y="1203" class="section">03  Localização publicada pelo app/dispositivo</text>
+  <rect x="95" y="1260" width="1410" height="44" rx="9" fill="#17365B"/>
+  <text x="120" y="1289" class="colhead">CAMPO / ALIAS</text><text x="520" y="1289" class="colhead">TIPO</text><text x="800" y="1289" class="colhead">USO NO SITE</text>
+  <path d="M490 1260v248M770 1260v248" class="line"/>
+  <path d="M95 1355h1410M95 1405h1410M95 1455h1410" class="line"/>
+  <text x="120" y="1338" class="field">latitude / longitude</text><text x="520" y="1338" class="type">number ou string</text><text x="800" y="1338" class="desc">Coordenadas convertidas para posicionar o marcador.</text>
+  <text x="120" y="1388" class="field">last_update / timestamp</text><text x="520" y="1388" class="type">Timestamp ou data</text><text x="800" y="1388" class="desc">Horário da localização; updatedAt também é aceito.</text>
+  <text x="120" y="1438" class="field">last_location / location</text><text x="520" y="1438" class="type">objeto ou string</text><text x="800" y="1438" class="desc">Alternativas: lat/lng, latitude/longitude ou lon.</text>
+  <text x="120" y="1488" class="field">updateTime</text><text x="520" y="1488" class="type">Timestamp</text><text x="800" y="1488" class="desc">Fallback do documento; pode não ser o instante do GPS.</text>
+
+  <rect x="70" y="1570" width="1460" height="110" rx="18" fill="#102D4E" stroke="#4F86FF" stroke-width="2"/>
+  <text x="105" y="1618" class="note">O site lê localização por onSnapshot; o app/dispositivo externo é quem a publica.</text>
+  <text x="105" y="1652" class="muted">A senha fica no Firebase Auth. Excluir a conta remove o Auth, mas o site não apaga users/{uid}.</text>
+  <text x="80" y="1715" class="muted">ALIBIS  ·  Dicionário atualizado conforme a implementação web atual</text>
+</svg>

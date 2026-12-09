@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1510" viewBox="0 0 1560 1510" role="img" aria-labelledby="title description">
+  <title id="title">Requisitos não funcionais do Alibis</title>
+  <desc id="description">Tabela com os dez requisitos não funcionais originais e um requisito de acessibilidade obrigatório acrescentado como RNF011.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; }
+      .title { font-size: 40px; font-weight: 700; fill: #102a43; }
+      .subtitle { font-size: 20px; fill: #486581; }
+      .header { font-size: 18px; font-weight: 700; fill: #fff; }
+      .code { font-size: 19px; font-weight: 700; fill: #164e8a; }
+      .description { font-size: 17px; fill: #243b53; }
+      .type { font-size: 17px; font-weight: 600; fill: #334e68; }
+      .badge-required { font-size: 16px; font-weight: 700; fill: #12634a; }
+      .badge-desirable { font-size: 16px; font-weight: 700; fill: #7c5c13; }
+      .footer { font-size: 16px; fill: #627d98; }
+    </style>
+  </defs>
+
+  <rect width="1560" height="1510" fill="#f3f7fb"/>
+  <rect width="1560" height="165" fill="#e5eff9"/>
+  <rect x="55" y="52" width="8" height="82" rx="4" fill="#2f80c9"/>
+  <text x="85" y="88" class="title">Requisitos não funcionais</text>
+  <text x="85" y="126" class="subtitle">Alibis • requisitos originais e acessibilidade obrigatória</text>
+
+  <rect x="55" y="195" width="1450" height="1185" rx="18" fill="#fff" stroke="#cfdae6" stroke-width="2"/>
+  <path d="M73 195H1487Q1505 195 1505 213V258H55V213Q55 195 73 195Z" fill="#174a7e"/>
+  <text x="80" y="232" class="header">Código</text>
+  <text x="230" y="232" class="header">Descrição</text>
+  <text x="1185" y="232" class="header" text-anchor="middle">Tipo</text>
+  <text x="1397" y="232" class="header" text-anchor="middle">Classificação</text>
+  <path d="M205 195V1380M1080 195V1380M1290 195V1380" stroke="#d7e1eb" stroke-width="2"/>
+  <path d="M55 258H1505M55 360H1505M55 462H1505M55 564H1505M55 666H1505M55 768H1505M55 870H1505M55 972H1505M55 1074H1505M55 1176H1505M55 1278H1505" stroke="#d7e1eb" stroke-width="2"/>
+
+  <text x="80" y="319" class="code">RNF001</text>
+  <text x="230" y="301" class="description"><tspan x="230">Interfaces intuitivas e fluidas em React (Web) e Flutter/</tspan><tspan x="230" dy="24">Material 3 (Mobile).</tspan></text>
+  <text x="1185" y="319" class="type" text-anchor="middle">Usabilidade</text>
+  <rect x="1322" y="298" width="150" height="40" rx="20" fill="#fff2cc"/><text x="1397" y="324" class="badge-desirable" text-anchor="middle">Desejável</text>
+
+  <text x="80" y="421" class="code">RNF002</text>
+  <text x="230" y="403" class="description"><tspan x="230">Layout responsivo com Tailwind CSS (Web) e layouts</tspan><tspan x="230" dy="24">adaptativos no Flutter (Mobile).</tspan></text>
+  <text x="1185" y="421" class="type" text-anchor="middle">Portabilidade</text>
+  <rect x="1322" y="400" width="150" height="40" rx="20" fill="#dff5e9"/><text x="1397" y="426" class="badge-required" text-anchor="middle">Obrigatório</text>
+
+  <text x="80" y="523" class="code">RNF003</text>
+  <text x="230" y="505" class="description"><tspan x="230">Proteger dados e controlar acesso via Firebase Authentication</tspan><tspan x="230" dy="24">em ambas as plataformas.</tspan></text>
+  <text x="1185" y="523" class="type" text-anchor="middle">Segurança</text>
+  <rect x="1322" y="502" width="150" height="40" rx="20" fill="#dff5e9"/><text x="1397" y="528" class="badge-required" text-anchor="middle">Obrigatório</text>
+
+  <text x="80" y="625" class="code">RNF004</text>
+  <text x="230" y="607" class="description"><tspan x="230">Usar Firebase (Firestore/Storage) para sincronização</tspan><tspan x="230" dy="24">de dados em tempo real.</tspan></text>
+  <text x="1185" y="625" class="type" text-anchor="middle">Confiabilidade</text>
+  <rect x="1322" y="604" width="150" height="40" rx="20" fill="#dff5e9"/><text x="1397" y="630" class="badge-required" text-anchor="middle">Obrigatório</text>
+
+  <text x="80" y="727" class="code">RNF005</text>
+  <text x="230" y="709" class="description"><tspan x="230">Seguir arquitetura baseada em componentes reutilizáveis</tspan><tspan x="230" dy="24">(React e Flutter).</tspan></text>
+  <text x="1185" y="727" class="type" text-anchor="middle">Manutenibilidade</text>
+  <rect x="1322" y="706" width="150" height="40" rx="20" fill="#dff5e9"/><text x="1397" y="732" class="badge-required" text-anchor="middle">Obrigatório</text>
+
+  <text x="80" y="829" class="code">RNF006</text>
+  <text x="230" y="811" class="description"><tspan x="230">Padronizar identidade visual e tipografia em todas as frentes</tspan><tspan x="230" dy="24">com Google Fonts.</tspan></text>
+  <text x="1185" y="829" class="type" text-anchor="middle">Usabilidade</text>
+  <rect x="1322" y="808" width="150" height="40" rx="20" fill="#fff2cc"/><text x="1397" y="834" class="badge-desirable" text-anchor="middle">Desejável</text>
+
+  <text x="80" y="931" class="code">RNF007</text>
+  <text x="230" y="913" class="description"><tspan x="230">Garantir carregamento eficiente com Vite (Web) e o motor</tspan><tspan x="230" dy="24">nativo do Flutter (Mobile).</tspan></text>
+  <text x="1185" y="931" class="type" text-anchor="middle">Performance</text>
+  <rect x="1322" y="910" width="150" height="40" rx="20" fill="#dff5e9"/><text x="1397" y="936" class="badge-required" text-anchor="middle">Obrigatório</text>
+
+  <text x="80" y="1033" class="code">RNF008</text>
+  <text x="230" y="1015" class="description"><tspan x="230">Otimizar resposta de consultas e recursos de hardware</tspan><tspan x="230" dy="24">(GPS/Câmera) na nuvem e no dispositivo.</tspan></text>
+  <text x="1185" y="1033" class="type" text-anchor="middle">Performance</text>
+  <rect x="1322" y="1012" width="150" height="40" rx="20" fill="#dff5e9"/><text x="1397" y="1038" class="badge-required" text-anchor="middle">Obrigatório</text>
+
+  <text x="80" y="1135" class="code">RNF009</text>
+  <text x="230" y="1117" class="description"><tspan x="230">Compatibilidade com navegadores modernos e sistemas</tspan><tspan x="230" dy="24">operacionais Android e iOS.</tspan></text>
+  <text x="1185" y="1135" class="type" text-anchor="middle">Portabilidade</text>
+  <rect x="1322" y="1114" width="150" height="40" rx="20" fill="#dff5e9"/><text x="1397" y="1140" class="badge-required" text-anchor="middle">Obrigatório</text>
+
+  <text x="80" y="1237" class="code">RNF010</text>
+  <text x="230" y="1219" class="description"><tspan x="230">Manter documentação técnica unificada de instalação</tspan><tspan x="230" dy="24">e configuração para Web e Mobile.</tspan></text>
+  <text x="1185" y="1237" class="type" text-anchor="middle">Manutenibilidade</text>
+  <rect x="1322" y="1216" width="150" height="40" rx="20" fill="#fff2cc"/><text x="1397" y="1242" class="badge-desirable" text-anchor="middle">Desejável</text>
+
+  <text x="80" y="1339" class="code">RNF011</text>
+  <text x="230" y="1305" class="description"><tspan x="230">Navegação por teclado, foco visível, estrutura semântica/ARIA;</tspan><tspan x="230" dy="23">Modo Fácil, temas claro/escuro, leitura em voz alta quando</tspan><tspan x="230" dy="23">suportada e respeito à preferência de movimento reduzido.</tspan></text>
+  <text x="1185" y="1339" class="type" text-anchor="middle">Acessibilidade</text>
+  <rect x="1322" y="1318" width="150" height="40" rx="20" fill="#dff5e9"/><text x="1397" y="1344" class="badge-required" text-anchor="middle">Obrigatório</text>
+
+</svg>

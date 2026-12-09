@@ -1,0 +1,51 @@
+{
+  "name": "alibis",
+  "version": "0.0.0",
+  "private": true,
+  "author": "Artur Borges de Carvalho",
+  "license": "Apache-2.0",
+  "main": "electron-main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "electron:dev": "vite",
+    "electron:build": "vite build && electron-builder"
+  },
+  "dependencies": {
+    "firebase": "^9.23.0",
+    "framer-motion": "^10.12.16",
+    "leaflet": "^1.9.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.20",
+    "electron": "^26.6.10",
+    "electron-builder": "^24.13.3",
+    "postcss": "^8.4.40",
+    "tailwindcss": "^3.4.5",
+    "vite": "^5.4.0"
+  },
+  "build": {
+    "appId": "com.alibis.app",
+    "productName": "Alibis",
+    "directories": {
+      "buildResources": "buildResources",
+      "output": "releases"
+    },
+    "files": [
+      "dist/**",
+      "electron-main.js",
+      "package.json",
+      "LICENSE",
+      "NOTICE"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    }
+  }
+}

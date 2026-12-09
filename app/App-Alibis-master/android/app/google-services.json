@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "507516381824",
+    "firebase_url": "https://alibis-58755-default-rtdb.firebaseio.com",
+    "project_id": "alibis-58755",
+    "storage_bucket": "alibis-58755.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:507516381824:android:ad1729be40ca94091f1465",
+        "android_client_info": {
+          "package_name": "com.example.alibis.pro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "507516381824-1a6bdvto4cn9s7lp6016bb1ih70peqmq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.alibis.pro",
+            "certificate_hash": "30857830da44444e767f523f32ead2d78872c025"
+          }
+        },
+        {
+          "client_id": "507516381824-nosvpose33agt7ebsd51qqfn1ds453j3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjXjnITD5M89LHC_tV_Y5YBYp0JX-9esk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "507516381824-nosvpose33agt7ebsd51qqfn1ds453j3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "507516381824-ehlhgjva08b20slq2hb03ak55v3o65mt.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.alibis"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

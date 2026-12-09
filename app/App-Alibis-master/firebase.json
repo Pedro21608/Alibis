@@ -1,0 +1,28 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "functions": {
+    "source": "functions"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "alibis-58755",
+          "appId": "1:507516381824:android:ad1729be40ca94091f1465",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "alibis-58755",
+          "configurations": {
+            "android": "1:507516381824:android:ad1729be40ca94091f1465",
+            "ios": "1:507516381824:ios:ea70070f063b58071f1465"
+          }
+        }
+      }
+    }
+  }
+}

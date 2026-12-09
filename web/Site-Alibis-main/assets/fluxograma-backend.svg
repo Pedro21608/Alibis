@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1040" viewBox="0 0 1480 1040" role="img" aria-labelledby="title description">
+  <title id="title">Fluxograma do backend do site Alibis</title>
+  <desc id="description">O site React publicado no Firebase Hosting usa Firebase Authentication e Cloud Firestore. Um app externo envia GPS ao Firestore, que atualiza o mapa Leaflet com mapas do OpenStreetMap. O download do APK aponta para GitHub Releases.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#52647a"/>
+    </marker>
+    <marker id="arrow-start" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10Z" fill="#52647a"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #172b4d; }
+      .title { font-size: 34px; font-weight: 700; }
+      .subtitle { font-size: 19px; fill: #52647a; }
+      .node-title { font-size: 22px; font-weight: 700; }
+      .node-copy { font-size: 17px; fill: #52647a; }
+      .edge-label { font-size: 16px; font-weight: 600; fill: #52647a; }
+      .note { font-size: 16px; fill: #52647a; }
+      .node { stroke-width: 2; rx: 18; }
+      .flow { fill: none; stroke: #52647a; stroke-width: 3; marker-end: url(#arrow); }
+      .two-way { fill: none; stroke: #52647a; stroke-width: 3; marker-start: url(#arrow-start); marker-end: url(#arrow); }
+      .external { fill: none; stroke: #7790aa; stroke-width: 3; stroke-dasharray: 8 7; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1480" height="1040" fill="#f5f8fc"/>
+  <text x="740" y="58" class="title" text-anchor="middle">Backend do site Alibis</text>
+  <text x="740" y="91" class="subtitle" text-anchor="middle">React conversa direto com Firebase pelo SDK — sem API própria</text>
+
+  <rect x="575" y="125" width="330" height="82" class="node" fill="#e8eef8" stroke="#91a5bd"/>
+  <text x="740" y="160" class="node-title" text-anchor="middle">Firebase Hosting</text>
+  <text x="740" y="185" class="node-copy" text-anchor="middle">publica o site (dist)</text>
+
+  <path d="M740 207V280" class="flow"/>
+
+  <rect x="575" y="280" width="330" height="120" class="node" fill="#dcecff" stroke="#6b9fdf"/>
+  <text x="740" y="327" class="node-title" text-anchor="middle">Site React</text>
+  <text x="740" y="357" class="node-copy" text-anchor="middle">Login • painel • download</text>
+  <text x="740" y="380" class="node-copy" text-anchor="middle">Firebase SDK</text>
+
+  <rect x="1080" y="280" width="310" height="120" class="node" fill="#f0eaff" stroke="#a48cdb"/>
+  <text x="1235" y="327" class="node-title" text-anchor="middle">GitHub Releases</text>
+  <text x="1235" y="357" class="node-copy" text-anchor="middle">Download do APK v1.0.2</text>
+  <path d="M905 340H1070" class="flow"/>
+  <text x="988" y="325" class="edge-label" text-anchor="middle">baixar APK</text>
+
+  <rect x="90" y="520" width="340" height="150" class="node" fill="#e7f5ed" stroke="#77b58a"/>
+  <text x="260" y="564" class="node-title" text-anchor="middle">Firebase Authentication</text>
+  <text x="260" y="596" class="node-copy" text-anchor="middle">Email • Google • cadastro</text>
+  <text x="260" y="621" class="node-copy" text-anchor="middle">Recuperação • sessão</text>
+
+  <path d="M575 335H500V552H440" class="flow"/>
+  <text x="492" y="470" class="edge-label" text-anchor="end">autenticar</text>
+  <path d="M440 636H475V375H565" class="flow"/>
+  <text x="487" y="623" class="edge-label" text-anchor="start">sessão</text>
+
+  <rect x="560" y="520" width="360" height="150" class="node" fill="#fff3db" stroke="#d7a94f"/>
+  <text x="740" y="564" class="node-title" text-anchor="middle">Cloud Firestore</text>
+  <text x="740" y="596" class="node-copy" text-anchor="middle">users/{uid} • perfil e GPS</text>
+  <text x="740" y="621" class="node-copy" text-anchor="middle">leitura ao vivo; busca por email</text>
+  <path d="M700 410V510" class="two-way"/>
+  <text x="685" y="466" class="edge-label" text-anchor="end">perfil / localização</text>
+
+  <rect x="90" y="790" width="340" height="112" class="node" fill="#edf2f7" stroke="#91a5bd"/>
+  <text x="260" y="837" class="node-title" text-anchor="middle">App / dispositivo</text>
+  <text x="260" y="869" class="node-copy" text-anchor="middle">origem externa do GPS</text>
+  <path d="M430 846H500V646H550" class="external"/>
+  <text x="513" y="765" class="edge-label" text-anchor="start">envia coordenadas</text>
+
+  <rect x="1050" y="520" width="340" height="150" class="node" fill="#e5f4f4" stroke="#68aaa9"/>
+  <text x="1220" y="564" class="node-title" text-anchor="middle">Mapa Leaflet</text>
+  <text x="1220" y="596" class="node-copy" text-anchor="middle">mostra posição e horário</text>
+  <text x="1220" y="621" class="node-copy" text-anchor="middle">atualiza em tempo real</text>
+  <path d="M930 595H1040" class="flow"/>
+  <text x="985" y="579" class="edge-label" text-anchor="middle">coordenadas</text>
+
+  <rect x="1050" y="790" width="340" height="112" class="node" fill="#edf2f7" stroke="#91a5bd"/>
+  <text x="1220" y="837" class="node-title" text-anchor="middle">OpenStreetMap</text>
+  <text x="1220" y="869" class="node-copy" text-anchor="middle">tiles do mapa</text>
+  <path d="M1220 670V780" class="flow"/>
+  <text x="1243" y="733" class="edge-label">mapa</text>
+
+  <path d="M90 940H1390" stroke="#d4deea" stroke-width="2"/>
+  <text x="740" y="973" class="note" text-anchor="middle">Conta: alterações em Auth e Firestore • exclusão remove Auth, não o documento</text>
+  <text x="740" y="1002" class="note" text-anchor="middle">Realtime Database: inicializado no SDK, mas não usado pelo fluxo atual do site</text>
+</svg>

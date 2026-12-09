@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1950" viewBox="0 0 1800 1950">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #0f172a }
+      .title { font-size: 38px; font-weight: 700 }
+      .subtitle { font-size: 19px; fill: #64748b }
+      .heading { font-size: 20px; font-weight: 700; fill: #1e3a5f }
+      .label { font-size: 17px; font-weight: 700 }
+      .small { font-size: 14px; fill: #475569 }
+      .card { stroke: #334155; stroke-width: 2; rx: 14 }
+      .app { fill: #dbeafe }
+      .server { fill: #dcfce7 }
+      .local { fill: #f1f5f9 }
+      .warn { fill: #fee2e2 }
+      .decision { fill: #fef3c7; stroke: #334155; stroke-width: 2 }
+      .arrow { fill: none; stroke: #334155; stroke-width: 3; marker-end: url(#arrow) }
+      .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; rx: 18 }
+    </style>
+  </defs>
+  <rect width="1800" height="1950" fill="#f8fafc"/>
+  <text x="900" y="58" text-anchor="middle" class="title">FLUXOGRAMA BACKEND — ALIBIS</text>
+  <text x="900" y="92" text-anchor="middle" class="subtitle">Caminhos principais do app</text>
+
+  <ellipse cx="900" cy="150" rx="100" ry="33" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+  <text x="900" y="156" text-anchor="middle" class="label">INÍCIO</text>
+  <path d="M900 183 V207" class="arrow"/>
+  <rect x="690" y="207" width="420" height="66" class="card app"/>
+  <text x="900" y="247" text-anchor="middle" class="label">Abrir app</text>
+  <path d="M900 273 V300" class="arrow"/>
+  <polygon points="900,300 1035,355 900,410 765,355" class="decision"/>
+  <text x="900" y="361" text-anchor="middle" class="label">Sessão ativa?</text>
+  <text x="674" y="346" class="small">NÃO</text>
+  <text x="1083" y="346" class="small">SIM</text>
+  <path d="M765 355 H550 V435" class="arrow"/>
+  <path d="M1035 355 H1250 V596 H1100" class="arrow"/>
+  <rect x="385" y="435" width="330" height="72" class="card app"/>
+  <text x="550" y="479" text-anchor="middle" class="label">Entrar / cadastrar</text>
+  <path d="M550 507 V535" class="arrow"/>
+  <rect x="385" y="535" width="300" height="72" class="card server"/>
+  <text x="535" y="579" text-anchor="middle" class="label">Firebase Auth</text>
+  <path d="M550 607 V620 H700" class="arrow"/>
+  <rect x="700" y="555" width="400" height="82" class="card app"/>
+  <text x="900" y="590" text-anchor="middle" class="label">TELA INICIAL</text>
+  <text x="900" y="615" text-anchor="middle" class="small">Escolher ação</text>
+  <rect x="35" y="730" width="330" height="950" class="panel"/>
+  <rect x="385" y="730" width="330" height="950" class="panel"/>
+  <rect x="735" y="730" width="330" height="950" class="panel"/>
+  <rect x="1085" y="730" width="330" height="950" class="panel"/>
+  <rect x="1435" y="730" width="330" height="950" class="panel"/>
+  <path d="M900 637 V690 H200 V790" class="arrow"/>
+  <path d="M900 690 H550 V790" class="arrow"/>
+  <path d="M900 690 V790" class="arrow"/>
+  <path d="M900 690 H1250 V790" class="arrow"/>
+  <path d="M900 690 H1600 V790" class="arrow"/>
+
+  <rect x="65" y="800" width="270" height="68" class="card app"/>
+  <text x="200" y="842" text-anchor="middle" class="label">Perfil / ajustes</text>
+  <path d="M200 868 V903" class="arrow"/>
+  <rect x="65" y="903" width="270" height="78" class="card server"/>
+  <text x="200" y="937" text-anchor="middle" class="label">Firebase Auth</text>
+  <text x="200" y="959" text-anchor="middle" class="small">Perfil / acesso</text>
+  <path d="M200 981 V1016" class="arrow"/>
+  <rect x="65" y="1016" width="270" height="78" class="card server"/>
+  <text x="200" y="1062" text-anchor="middle" class="label">users/{uid}</text>
+  <rect x="65" y="1133" width="270" height="90" class="card local"/>
+  <text x="200" y="1170" text-anchor="middle" class="label">Sair</text>
+  <text x="200" y="1196" text-anchor="middle" class="small">Encerra sessão</text>
+  <path d="M200 1094 V1133" class="arrow"/>
+
+  <rect x="415" y="800" width="270" height="68" class="card app"/>
+  <text x="550" y="842" text-anchor="middle" class="label">Novo contato</text>
+  <path d="M550 868 V903" class="arrow"/>
+  <rect x="415" y="903" width="270" height="78" class="card server"/>
+  <text x="550" y="949" text-anchor="middle" class="label">Buscar por e-mail</text>
+  <path d="M550 981 V1007" class="arrow"/>
+  <polygon points="550,1007 640,1052 550,1097 460,1052" class="decision"/>
+  <text x="550" y="1058" text-anchor="middle" class="label">Encontrou?</text>
+  <path d="M550 1097 V1132" class="arrow"/>
+  <rect x="415" y="1132" width="270" height="100" class="card server"/>
+  <text x="550" y="1172" text-anchor="middle" class="label">Salvar contato</text>
+  <text x="550" y="1198" text-anchor="middle" class="small">trustedContacts + UID</text>
+  <path d="M550 1232 V1267" class="arrow"/>
+  <rect x="415" y="1267" width="270" height="84" class="card app"/>
+  <text x="550" y="1301" text-anchor="middle" class="label">Acesso autorizado</text>
+  <text x="550" y="1327" text-anchor="middle" class="small">SOS / mapa</text>
+  <text x="425" y="1107" class="small">NÃO: erro</text>
+
+  <rect x="765" y="800" width="270" height="68" class="card app"/>
+  <text x="900" y="842" text-anchor="middle" class="label">Ativar SOS</text>
+  <path d="M900 868 V903" class="arrow"/>
+  <rect x="765" y="903" width="270" height="78" class="card server"/>
+  <text x="900" y="937" text-anchor="middle" class="label">SOS = ativo</text>
+  <text x="900" y="959" text-anchor="middle" class="small">Firestore</text>
+  <path d="M900 981 V1016" class="arrow"/>
+  <rect x="765" y="1016" width="270" height="78" class="card server"/>
+  <text x="900" y="1062" text-anchor="middle" class="label">Cloud Function</text>
+  <path d="M900 1094 V1129" class="arrow"/>
+  <rect x="765" y="1129" width="270" height="78" class="card server"/>
+  <text x="900" y="1175" text-anchor="middle" class="label">Alerta FCM</text>
+  <path d="M900 1207 V1242" class="arrow"/>
+  <rect x="765" y="1242" width="270" height="78" class="card app"/>
+  <text x="900" y="1288" text-anchor="middle" class="label">Notificação SOS</text>
+  <path d="M900 1320 V1355" class="arrow"/>
+  <rect x="765" y="1355" width="270" height="78" class="card app"/>
+  <text x="900" y="1401" text-anchor="middle" class="label">GPS → Firestore</text>
+  <path d="M900 1433 V1468" class="arrow"/>
+  <rect x="765" y="1468" width="270" height="92" class="card server"/>
+  <text x="900" y="1505" text-anchor="middle" class="label">Mapa ao vivo</text>
+  <text x="900" y="1532" text-anchor="middle" class="small">Lê users/{uid}</text>
+  <path d="M900 1560 V1595" class="arrow"/>
+  <rect x="765" y="1595" width="270" height="68" class="card app"/>
+  <text x="900" y="1637" text-anchor="middle" class="label">Desativar SOS</text>
+
+  <rect x="1115" y="800" width="270" height="68" class="card app"/>
+  <text x="1250" y="842" text-anchor="middle" class="label">Gravar vídeo / áudio</text>
+  <path d="M1250 868 V903" class="arrow"/>
+  <rect x="1115" y="903" width="270" height="78" class="card local"/>
+  <text x="1250" y="949" text-anchor="middle" class="label">Salvar no aparelho</text>
+  <path d="M1250 981 V1016" class="arrow"/>
+  <rect x="1115" y="1016" width="270" height="78" class="card local"/>
+  <text x="1250" y="1062" text-anchor="middle" class="label">Fica local</text>
+  <rect x="1115" y="1133" width="270" height="90" class="card warn"/>
+  <text x="1250" y="1170" text-anchor="middle" class="label">Sem upload</text>
+  <text x="1250" y="1196" text-anchor="middle" class="small">ao Firebase</text>
+  <path d="M1250 1094 V1133" class="arrow"/>
+
+  <rect x="1465" y="800" width="270" height="68" class="card server"/>
+  <text x="1600" y="842" text-anchor="middle" class="label">evidencias</text>
+  <path d="M1600 868 V895" class="arrow"/>
+  <polygon points="1600,895 1690,940 1600,985 1510,940" class="decision"/>
+  <text x="1600" y="946" text-anchor="middle" class="label">É AVI?</text>
+  <text x="1694" y="934" class="small">SIM</text>
+  <text x="1480" y="1011" class="small">NÃO</text>
+  <path d="M1690 940 H1715 V1030 H1660" class="arrow"/>
+  <rect x="1465" y="1030" width="270" height="78" class="card server"/>
+  <text x="1600" y="1076" text-anchor="middle" class="label">Converter AVI</text>
+  <path d="M1600 1108 V1143" class="arrow"/>
+  <rect x="1465" y="1143" width="270" height="78" class="card server"/>
+  <text x="1600" y="1189" text-anchor="middle" class="label">Storage / MP4</text>
+  <path d="M1510 940 H1460 V1270 H1600 V1300" class="arrow"/>
+  <path d="M1600 1221 V1300" class="arrow"/>
+  <rect x="1465" y="1300" width="270" height="78" class="card app"/>
+  <text x="1600" y="1346" text-anchor="middle" class="label">Galeria / player</text>
+
+  <rect x="90" y="1740" width="1620" height="118" class="panel"/>
+  <text x="900" y="1777" text-anchor="middle" class="heading">BACKEND FIREBASE</text>
+  <text x="900" y="1818" text-anchor="middle" class="label">Auth  ·  Firestore  ·  Functions  ·  FCM  ·  Storage</text>
+</svg>
