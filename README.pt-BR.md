@@ -64,7 +64,7 @@ Desenvolvido em **Flutter (Dart)** com Material 3:
 * Gerenciamento de **Contatos de Confiança** e notificações *push* via **Firebase Cloud Messaging (FCM)** + **Cloud Functions** (incluindo conversão automática de `.avi` para `.mp4`).
 * Galeria de evidências com reprodutor de vídeo integrado e personalização de temas (Claro, Escuro, Alto Contraste e cores de destaque).
 
-### 3. Portal Web & Desktop (`/web`)
+### 3. Portal Web & Desktop (`/web`) https://alibis-58755.web.app/
 Desenvolvido em **React**, **Vite** e **Tailwind CSS** (com suporte opcional a empacotamento desktop via **Electron**):
 * Landing page institucional apresentando o produto, hardware e especificações técnicas.
 * Dashboard autenticado com **Mapa ao Vivo (`Leaflet` + OpenStreetMap)** atualizado em tempo real via `onSnapshot` do Cloud Firestore.
