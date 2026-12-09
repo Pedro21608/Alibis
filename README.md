@@ -71,7 +71,7 @@ Built with **Flutter (Dart)** following Material 3 guidelines:
 * **Trusted Contacts** management and instant push notifications via **Firebase Cloud Messaging (FCM)** + **Cloud Functions** (including automated `.avi` to `.mp4` transcoding).
 * Evidence gallery with an integrated video player and accessibility-first theming (Light, Dark, High Contrast, and custom accent colors).
 
-### 3. Web & Desktop Portal (`/web`)
+### 3. Web & Desktop Portal (`/web`) https://alibis-58755.web.app/
 
 Built with **React**, **Vite**, and **Tailwind CSS** (with optional desktop packaging via **Electron**):
 
